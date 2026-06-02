@@ -1,0 +1,259 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+
+const WA_LINK = "https://wa.me/5562996358321?text=Oi%20Ju!%20Vi%20seu%20site%20e%20quero%20encomendar%20doces";
+
+const SERVICES = [
+  { title: "Doces Caseiros", desc: "Brigadeiros, beijinhos, doces de fruta - receita da mamae", icon: "&#127856;", href: "/servicos/doces-caseiros/" },
+  { title: "Bolos Artesanais", desc: "Bolos fofinhos com sabor de vovó, feitos com amor", icon: "&#127874;", href: "/servicos/bolos-artesanais/" },
+  { title: "Doces para Festas", desc: "Tabelas completas por evento, encomendas sob medida", icon: "&#127880;", href: "/servicos/doces-para-festas/" },
+  { title: "Tortas Doces", desc: "Torta de limao, chocolate, doce de leite e mais", icon: "&#129472;", href: "/servicos/tortas-doces/" },
+  { title: "Aulas de Culinaria", desc: "Aprenda a fazer doces caseiros com a Ju em Trindade", icon: "&#127859;", href: "/aulas/" },
+  { title: "Cestas Cafe da Manha", desc: "Cestas completas para surpreender quem voce ama", icon: "&#9749;", href: "/servicos/cestas-cafe-manha/" },
+];
+
+const DEPOIMENTS = [
+  { name: "Maria Aparecida", text: "Os brigadeiros da Ju sao o melhor que ja comi em Trindade! Sabor de verdade.", city: "Trindade, GO" },
+  { name: "Carla Mendes", text: "Encomendei para o aniversario da minha filha, todo mundo elogiou! Super recomendo.", city: "Goiania, GO" },
+  { name: "Rosa Lima", text: "Fiz a aula de culinaria e aprendi receitas que nunca imaginei. A Ju tem muita paciencia!", city: "Trindade, GO" },
+];
+
+const FAQS = [
+  { q: "Como faco para encomendar doces?", a: "Facil! Clique no botao WhatsApp e fale direto com a Ju. Ela atende de segunda a sabado, das 8h as 18h." },
+  { q: "Qual o prazo para encomendas?", a: "Para festas, ideal encomendar com pelo menos 3 dias de antecedencia. Para pedidos menores, no mesmo dia dependendo da disponibilidade." },
+  { q: "Voces entregam em Goiania?", a: "Sim! Atendemos Trindade, Goiania, Anapolis e Itumbiara. Consulte a taxa de entrega pelo WhatsApp." },
+  { q: "Os doces sao feitos no dia?", a: "Sim! Todos os doces sao produzidos no dia da entrega, com ingredientes selecionados e receitas artesanais." },
+  { q: "Voce da aulas de culinaria?", a: "Sim! A Ju oferece aulas presenciais em Trindade GO. Aprenda a fazer brigadeiros, bolos e doces para festas." },
+];
+---
+
+<MainLayout
+  title="Ju dOCERIA - Doces Caseiros em Trindade GO | Encomendas pelo WhatsApp"
+  description="Doces caseiros com receita da mae em Trindade, GO. Brigadeiros, bolos artesanais, tortas e doces para festas. Encomende pelo WhatsApp (62) 99635-8321. Aulas de culinaria."
+  canonical="https://judoceria.com.br"
+>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <span class="hero-badge">&#9733; Receita da Mamae desde Sempre</span>
+        <h1>Doces Caseiros que<br/><em>Emocionam</em></h1>
+        <p class="hero-sub">Brigadeiros, bolos e tortas artesanais feitos com receita de familia em Trindade, GO. Encomende pelo WhatsApp e sinta o sabor do carinho caseiro.</p>
+        <div class="hero-ctas">
+          <a href={WA_LINK} target="_blank" rel="noopener" class="btn btn-whatsapp">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.881 11.881 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Encomendar pelo WhatsApp
+          </a>
+          <a href="#cardapio" class="btn btn-outline">Ver Cardapio</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card">
+          <div class="hero-card-emoji">&#127856;</div>
+          <p class="hero-card-text">Feito com amor,<br/>sabor de casa</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES / CARDAPIO -->
+  <section id="cardapio" class="section">
+    <div class="container">
+      <h2 class="section-title">Nosso Cardapio</h2>
+      <p class="section-subtitle">Cada doce e feito com ingredientes selecionados e receitas que passam de geracao em geracao.</p>
+      <div class="grid-3">
+        {SERVICES.map(s => (
+          <a href={s.href} class="card service-card">
+            <span class="service-icon">{s.icon}</span>
+            <h3>{s.title}</h3>
+            <p>{s.desc}</p>
+            <span class="service-cta">Ver mais &rarr;</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="section section-alt">
+    <div class="container sobre-grid">
+      <div class="sobre-visual">
+        <div class="sobre-emoji">&#128149;</div>
+      </div>
+      <div class="sobre-text">
+        <span class="sobre-badge">Nossa Historia</span>
+        <h2>Da cozinha da mamae<br/>para a sua mesa</h2>
+        <p>A Ju dOCERIA nasceu do amor pelos doces caseiros. Com as receitas da mamae, que aprendera com a avo, cada brigadeiro, cada bolo carrega a tradicao e o carinho de geracoes.</p>
+        <p>Hoje, em Trindade-GO, a Ju prepara cada encomenda com o mesmo cuidado de quem faz para a propria familia. Porque doce bom e doce feito com amor.</p>
+        <a href="/sobre/" class="btn btn-primary">Conheca nossa historia</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">O que dizem sobre nos</h2>
+      <div class="grid-3">
+        {DEPOIMENTS.map(d => (
+          <div class="card depoimento">
+            <p class="depoimento-text">"{d.text}"</p>
+            <div class="depoimento-author">
+              <strong>{d.name}</strong>
+              <span>{d.city}</span>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- COBERTURA -->
+  <section class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Atendemos na sua regiao</h2>
+      <p class="section-subtitle">Encomende doces caseiros para qualquer evento nas principais cidades de Goias.</p>
+      <div class="grid-4">
+        <a href="/trindade/" class="card city-card">
+          <span class="city-icon">&#128205;</span>
+          <h3>Trindade</h3>
+          <p>Atendimento principal</p>
+        </a>
+        <a href="/cidades/goiania/" class="card city-card">
+          <span class="city-icon">&#128205;</span>
+          <h3>Goiania</h3>
+          <p>Encomendas e delivery</p>
+        </a>
+        <a href="/cidades/anapolis/" class="card city-card">
+          <span class="city-icon">&#128205;</span>
+          <h3>Anapolis</h3>
+          <p>Encomendas sob consulta</p>
+        </a>
+        <a href="/cidades/itumbiara/" class="card city-card">
+          <span class="city-icon">&#128205;</span>
+          <h3>Itumbiara</h3>
+          <p>Encomendas sob consulta</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section">
+    <div class="container faq-container">
+      <h2 class="section-title">Perguntas Frequentes</h2>
+      <div class="faq-list">
+        {FAQS.map((faq, i) => (
+          <details class="faq-item">
+            <summary>{faq.q}</summary>
+            <p>{faq.a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="section cta-final">
+    <div class="container cta-inner">
+      <h2>Pronto para saborear?</h2>
+      <p>Encomende seus doces caseiros agora pelo WhatsApp. Atendimento rapido e personalizado em Trindade e regiao.</p>
+      <a href={WA_LINK} target="_blank" rel="noopener" class="btn btn-whatsapp">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.881 11.881 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Falar com a Ju no WhatsApp
+      </a>
+    </div>
+  </section>
+
+</MainLayout>
+
+<style>
+  /* Hero */
+  .hero { padding: var(--space-2xl) 0; background: linear-gradient(135deg, hsl(30, 40%, 97%) 0%, hsl(28, 60%, 95%) 100%); }
+  .hero-inner { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: var(--space-xl); align-items: center; }
+  .hero-badge { display: inline-block; background: var(--color-primary); color: var(--color-white); padding: 0.375rem 1rem; border-radius: var(--radius-full); font-size: 0.85rem; font-weight: 600; margin-bottom: var(--space-md); }
+  .hero h1 { margin-bottom: var(--space-md); color: var(--color-text); }
+  .hero h1 em { color: var(--color-primary); font-style: italic; }
+  .hero-sub { font-size: 1.15rem; color: var(--color-text-muted); margin-bottom: var(--space-lg); max-width: 540px; }
+  .hero-ctas { display: flex; gap: var(--space-md); flex-wrap: wrap; }
+  .hero-visual { display: flex; justify-content: center; }
+  .hero-card {
+    width: 280px; height: 320px;
+    background: linear-gradient(145deg, hsl(28, 80%, 52%), hsl(350, 70%, 55%));
+    border-radius: var(--radius-lg);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    color: white; text-align: center;
+    box-shadow: var(--shadow-lg);
+    transform: rotate(3deg);
+  }
+  .hero-card-emoji { font-size: 5rem; margin-bottom: var(--space-md); }
+  .hero-card-text { font-family: var(--font-display); font-size: 1.4rem; line-height: 1.3; }
+
+  @media (max-width: 768px) {
+    .hero-inner { grid-template-columns: 1fr; text-align: center; }
+    .hero-ctas { justify-content: center; }
+    .hero-visual { display: none; }
+  }
+
+  /* Services */
+  .service-card { text-align: center; cursor: pointer; }
+  .service-icon { font-size: 2.5rem; display: block; margin-bottom: var(--space-sm); }
+  .service-card h3 { margin-bottom: var(--space-xs); font-size: 1.2rem; }
+  .service-card p { color: var(--color-text-muted); font-size: 0.95rem; margin-bottom: var(--space-sm); }
+  .service-cta { color: var(--color-primary); font-weight: 600; font-size: 0.9rem; }
+
+  /* Section alt bg */
+  .section-alt { background: var(--color-surface); }
+
+  /* Sobre */
+  .sobre-grid { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: var(--space-xl); align-items: center; }
+  .sobre-visual { display: flex; justify-content: center; }
+  .sobre-emoji { font-size: 6rem; }
+  .sobre-badge { display: inline-block; background: hsl(28, 80%, 95%); color: var(--color-primary); padding: 0.375rem 1rem; border-radius: var(--radius-full); font-size: 0.85rem; font-weight: 600; margin-bottom: var(--space-md); }
+  .sobre-text h2 { margin-bottom: var(--space-md); }
+  .sobre-text p { margin-bottom: var(--space-md); color: var(--color-text-muted); line-height: 1.7; }
+  @media (max-width: 768px) { .sobre-grid { grid-template-columns: 1fr; } }
+
+  /* Depoimentos */
+  .depoimento { border-left: 3px solid var(--color-primary); }
+  .depoimento-text { font-style: italic; color: var(--color-text-muted); margin-bottom: var(--space-sm); line-height: 1.6; }
+  .depoimento-author strong { display: block; color: var(--color-text); }
+  .depoimento-author span { font-size: 0.85rem; color: var(--color-text-muted); }
+
+  /* City cards */
+  .city-card { text-align: center; }
+  .city-icon { font-size: 2rem; display: block; margin-bottom: var(--space-xs); }
+  .city-card h3 { font-size: 1.1rem; margin-bottom: 0.25rem; }
+  .city-card p { font-size: 0.9rem; color: var(--color-text-muted); }
+
+  /* FAQ */
+  .faq-container { max-width: 720px; }
+  .faq-list { display: flex; flex-direction: column; gap: var(--space-sm); }
+  .faq-item {
+    background: var(--color-white);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+  }
+  .faq-item summary {
+    padding: var(--space-md) var(--space-lg);
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--color-text);
+    list-style: none;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .faq-item summary::after { content: '+'; font-size: 1.3rem; color: var(--color-primary); }
+  .faq-item[open] summary::after { content: '-'; }
+  .faq-item p { padding: 0 var(--space-lg) var(--space-md); color: var(--color-text-muted); }
+
+  /* CTA Final */
+  .cta-final { background: linear-gradient(135deg, var(--color-primary) 0%, hsl(350, 70%, 55%) 100%); }
+  .cta-inner { text-align: center; color: white; }
+  .cta-inner h2 { color: white; margin-bottom: var(--space-md); }
+  .cta-inner p { color: hsl(0, 0%, 95%); margin-bottom: var(--space-lg); max-width: 500px; margin-left: auto; margin-right: auto; }
+  .cta-inner .btn-whatsapp { background: var(--color-white); color: var(--color-primary); }
+  .cta-inner .btn-whatsapp svg { fill: var(--color-primary); }
+  .cta-inner .btn-whatsapp:hover { background: hsl(0, 0%, 95%); }
+</style>

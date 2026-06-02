@@ -1,0 +1,51 @@
+---
+export interface Props {
+  title: string;
+  description: string;
+  canonical?: string;
+}
+
+const { title, description, canonical } = Astro.props;
+---
+
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="generator" content={Astro.generator} />
+
+<title>{title}</title>
+<meta name="description" content={description} />
+<meta name="robots" content="index, follow" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+<meta property="og:locale" content="pt_BR" />
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+
+<!-- Schema.org -->
+<script type="application/ld+json" set:html={JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "Bakery",
+  "name": "Ju dOCERIA - Doces Caseiros em Trindade GO",
+  "description": "Doces caseiros com receita da mae em Trindade, GO. Encomendas para festas, aulas de culinaria e delivery via WhatsApp.",
+  "url": canonical || "https://judoceria.com.br",
+  "telephone": "+55-62-99635-8321",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Trindade",
+    "addressRegion": "GO",
+    "addressCountry": "BR"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": -16.65, "longitude": -49.49 },
+  "servesCuisine": "Confeitaria Artesanal",
+  "priceRange": "$$",
+  "openingHours": "Mo-Sa 08:00-18:00"
+})} />
+
+<!-- llms.txt link -->
+<link rel="alternate" type="text/plain" href="/llms.txt" />

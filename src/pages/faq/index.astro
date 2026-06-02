@@ -1,0 +1,26 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+---
+<MainLayout title="Perguntas Frequentes - Ju dOCERIA" description="FAQ sobre doces caseiros, encomendas e aulas de culinaria.">
+  <section class="section"><div class="container static-page">
+    <h1>Perguntas Frequentes</h1>
+    <div class="faq-list">
+      <details class="faq-item"><summary>Como faco para encomendar?</summary><p>Clique no WhatsApp e fale com a Ju. Seg-Sab 8h-18h.</p></details>
+      <details class="faq-item"><summary>Qual o prazo?</summary><p>Festas: 3 dias. Pedidos menores: mesmo dia.</p></details>
+      <details class="faq-item"><summary>Entregam em Goiania?</summary><p>Sim! Trindade, Goiania, Anapolis e Itumbiara.</p></details>
+      <details class="faq-item"><summary>Os doces sao feitos no dia?</summary><p>Sim, todos produzidos no dia da entrega.</p></details>
+      <details class="faq-item"><summary>Como funcionam as aulas?</summary><p>Presenciais em Trindade GO. Turmas pequenas, material incluso.</p></details>
+      <details class="faq-item"><summary>Formas de pagamento?</summary><p>Dinheiro, PIX ou cartao na entrega.</p></details>
+    </div>
+  </div></section>
+</MainLayout>
+<style>
+  .static-page { max-width: 720px; }
+  .static-page h1 { margin-bottom: 1.5rem; }
+  .faq-list { display: flex; flex-direction: column; gap: 0.5rem; }
+  .faq-item { background: var(--color-white); border-radius: var(--radius-md); box-shadow: var(--shadow-sm); overflow: hidden; }
+  .faq-item summary { padding: 1rem 1.5rem; cursor: pointer; font-weight: 600; list-style: none; }
+  .faq-item summary::after { content: '+'; float: right; color: var(--color-primary); }
+  .faq-item[open] summary::after { content: '-'; }
+  .faq-item p { padding: 0 1.5rem 1rem; color: var(--color-text-muted); }
+</style>

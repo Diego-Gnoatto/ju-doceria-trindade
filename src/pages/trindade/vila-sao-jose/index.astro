@@ -1,0 +1,27 @@
+---
+import MainLayout from '../../../layouts/MainLayout.astro';
+---
+<MainLayout title="Doces Caseiros no Vila Sao Jose - Trindade GO | Ju dOCERIA" description="Doces caseiros no Vila Sao Jose, Trindade GO. Encomende pelo WhatsApp (62) 99635-8321.">
+  <section class="section">
+    <div class="container">
+      <h1>Doces Caseiros no Vila Sao Jose</h1>
+      <p>A Ju dOCERIA entrega doces artesanais no Vila Sao Jose, Trindade-GO. Receita da mamae, sabor de casa.</p>
+      <a href="https://wa.me/5562996358321?text=Oi%20Ju!%20Moro%20no%20Vila Sao Jose%20e%20quero%20encomendar%20doces" target="_blank" rel="noopener" class="btn btn-whatsapp">Encomendar no Vila Sao Jose</a>
+    </div>
+  </section>
+  <section class="section section-alt">
+    <div class="container">
+      <div class="grid-3">
+        <a href="/servicos/doces-caseiros/" class="card"><h3>&#127856; Doces Caseiros</h3></a>
+        <a href="/servicos/bolos-artesanais/" class="card"><h3>&#127874; Bolos</h3></a>
+        <a href="/servicos/doces-para-festas/" class="card"><h3>&#127880; Festas</h3></a>
+      </div>
+    </div>
+  </section>
+</MainLayout>
+<style>
+  h1 { text-align: center; margin-bottom: 1.5rem; }
+  p { text-align: center; max-width: 600px; margin: 0 auto 1.5rem; color: var(--color-text-muted); }
+  .btn-whatsapp { display: block; width: fit-content; margin: 1rem auto; }
+  .section-alt { background: var(--color-surface); }
+</style>

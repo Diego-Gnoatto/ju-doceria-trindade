@@ -1,0 +1,47 @@
+---
+import MainLayout from '../../../layouts/MainLayout.astro';
+const WA_LINK = "https://wa.me/5562996358321?text=Oi%20Ju!%20Quero%20encomendar%20bolos";
+---
+<MainLayout title="Bolos Artesanais em Trindade GO | Ju dOCERIA" description="Bolos artesanais caseiros em Trindade GO. Bolo de chocolate, laranja, cenoura. WhatsApp (62) 99635-8321.">
+  <section class="section">
+    <div class="container">
+      <span class="hero-emoji">&#127874;</span>
+      <h1>Bolos Artesanais Caseiros</h1>
+      <p class="intro">Bolos fofinhos com sabor de vovo, feitos com receitas que passam de geracao.</p>
+      <a href={WA_LINK} target="_blank" rel="noopener" class="btn btn-whatsapp">Encomendar pelo WhatsApp</a>
+    </div>
+  </section>
+  <section class="section section-alt">
+    <div class="container">
+      <h2>O que oferecemos</h2>
+      <div class="grid-2">
+        <div class="card"><h3>Bolo de chocolate</h3><p>Feito com ingredientes selecionados e receita da mamae.</p></div>
+        <div class="card"><h3>Bolo de laranja</h3><p>Feito com ingredientes selecionados e receita da mamae.</p></div>
+        <div class="card"><h3>Bolo de cenoura</h3><p>Feito com ingredientes selecionados e receita da mamae.</p></div>
+        <div class="card"><h3>Bolo de coco</h3><p>Feito com ingredientes selecionados e receita da mamae.</p></div>
+        <div class="card"><h3>Bolo de banana</h3><p>Feito com ingredientes selecionados e receita da mamae.</p></div>
+        <div class="card"><h3>Naked cake</h3><p>Feito com ingredientes selecionados e receita da mamae.</p></div>
+        <div class="card"><h3>Bolo recheado</h3><p>Feito com ingredientes selecionados e receita da mamae.</p></div>
+        <div class="card"><h3>Bolo de formatura</h3><p>Feito com ingredientes selecionados e receita da mamae.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="section cta-final">
+    <div class="container cta-inner">
+      <h2>Quer encomendar?</h2>
+      <a href={WA_LINK} target="_blank" rel="noopener" class="btn btn-whatsapp">WhatsApp (62) 99635-8321</a>
+    </div>
+  </section>
+</MainLayout>
+<style>
+  .hero-emoji { font-size: 4rem; display: block; text-align: center; margin-bottom: 1rem; }
+  h1 { text-align: center; margin-bottom: 1rem; }
+  .intro { text-align: center; max-width: 600px; margin: 0 auto 2rem; color: var(--color-text-muted); font-size: 1.1rem; }
+  .btn-whatsapp { display: block; width: fit-content; margin: 0 auto 2rem; }
+  h2 { text-align: center; margin-bottom: 2rem; }
+  .section-alt { background: var(--color-surface); }
+  .cta-final { background: linear-gradient(135deg, var(--color-primary), hsl(350,70%,55%)); }
+  .cta-inner { text-align: center; color: white; }
+  .cta-inner h2 { color: white; margin-bottom: 1.5rem; }
+  .cta-inner .btn-whatsapp { background: white; color: var(--color-primary); }
+</style>
